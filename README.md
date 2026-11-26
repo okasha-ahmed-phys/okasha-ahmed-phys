@@ -5,8 +5,8 @@ My current thesis studies spin–orbit proximity effects and correlated phases i
 with self-consistent Hartree–Fock theory.
 
 **Projects**
-- [graphene-quantum-hall-kwant](https://github.com/demo-ed/graphene-quantum-hall-kwant): half-integer quantum Hall effect in graphene with Kwant
-- [pinns-deepxde](https://github.com/demo-ed/pinns-deepxde): physics-informed neural networks for PDEs
-- [grover-search-qiskit](https://github.com/demo-ed/grover-search-qiskit): Grover's algorithm in Qiskit
+- [graphene-quantum-hall-kwant](https://github.com/okasha-ahmed-phys/graphene-quantum-hall-kwant): half-integer quantum Hall effect in graphene with Kwant
+- [pinns-deepxde](https://github.com/okasha-ahmed-phys/pinns-deepxde): physics-informed neural networks for PDEs
+- [grover-search-qiskit](https://github.com/okasha-ahmed-phys/grover-search-qiskit): Grover's algorithm in Qiskit
 
 **Tools:** Python, NumPy/SciPy, Kwant, DeepXDE, Qiskit, LaTeX
